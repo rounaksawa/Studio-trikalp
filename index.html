@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Studio Trikalp – Architecture Pricing</title>
+
+  <!-- ======================
+       Global Styles
+       Apple-inspired minimal
+       ====================== -->
+  <style>
+    /* CSS Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #f5f5f7;
+      --card-bg: #ffffff;
+      --text-dark: #1d1d1f;
+      --text-muted: #6e6e73;
+      --accent: #4f6df5;
+      --shadow-soft: 0 10px 30px rgba(0,0,0,0.08);
+      --radius: 22px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    /* ======================
+       Subtle Grid Background
+       ====================== */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,0,0,0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,0.035) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    /* ======================
+       Layout Containers
+       ====================== */
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 80px 24px;
+    }
+
+    /* ======================
+       Hero Section
+       ====================== */
+    .hero {
+      text-align: center;
+      padding-top: 120px;
+      padding-bottom: 100px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 5vw, 4rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    /* ======================
+       Pricing Section
+       ====================== */
+    .pricing {
+      padding-top: 40px;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+      margin-top: 40px;
+    }
+
+    .pricing-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      padding: 40px 32px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      cursor: pointer;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+    }
+
+    .pricing-card h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .pricing-card .subtitle {
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .price {
+      font-size: 2.4rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .pricing-card ul {
+      list-style: none;
+    }
+
+    .pricing-card ul li {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    /* ======================
+       Add-On Section
+       ====================== */
+    .addons {
+      margin-top: 120px;
+      text-align: center;
+    }
+
+    .addons h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .addons p {
+      max-width: 720px;
+      margin: auto;
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    .addons .highlight {
+      color: var(--text-dark);
+      font-weight: 500;
+      margin-top: 20px;
+      display: block;
+    }
+
+    /* ======================
+       Footer
+       ====================== */
+    footer {
+      padding: 80px 24px 40px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    footer .email {
+      font-size: 1rem;
+      color: var(--text-dark);
+      font-weight: 500;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    /* ======================
+       Responsive Tweaks
+       ====================== */
+    @media (max-width: 600px) {
+      .hero {
+        padding-top: 90px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======================
+       Hero
+       ====================== -->
+  <section class="hero">
+    <h1>Studio Trikalp</h1>
+    <p>Architecture • Planning • Vastu • Interiors</p>
+  </section>
+
+  <!-- ======================
+       Pricing Cards
+       ====================== -->
+  <section class="pricing">
+    <div class="pricing-grid">
+
+      <!-- Card 1 -->
+      <div class="pricing-card">
+        <h3>Architecture + Planning + Vastu</h3>
+        <div class="subtitle">Design Only</div>
+        <div class="price">₹8 / sq.ft</div>
+        <ul>
+          <li>Based on plot area</li>
+          <li>No execution</li>
+          <li>Concept & design drawings</li>
+        </ul>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="pricing-card">
+        <h3>Architecture + Planning + Vastu</h3>
+        <div class="subtitle">Design + Execution</div>
+        <div class="price">₹25 / sq.ft</div>
+        <ul>
+          <li>Based on plot area</li>
+          <li>Includes working drawings</li>
+          <li>Execution support</li>
+        </ul>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="pricing-card">
+        <h3>Interior Design</h3>
+        <div class="subtitle">Drawings + Execution</div>
+        <div class="price">₹55 / sq.ft</div>
+        <ul>
+          <li>Based on interior area</li>
+          <li>Detailed drawings</li>
+          <li>Material & execution coordination</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================
+       Add-Ons
+       ====================== -->
+  <section class="addons">
+    <h2>Optional Add-Ons</h2>
+    <p>
+      3D Views available at <strong>₹10 / sq.ft</strong> (floor area).
+      <span class="highlight">
+        Exterior views are not included and are charged separately based on design complexity.
+      </span>
+    </p>
+  </section>
+
+  <!-- ======================
+       Footer
+       ====================== -->
+  <footer>
+    <span class="email">studiotrikalp@gmail.com</span>
+    © Studio Trikalp. All rights reserved.
+  </footer>
+
+</body>
+</html>
